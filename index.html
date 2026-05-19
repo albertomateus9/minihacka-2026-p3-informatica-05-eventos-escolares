@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Controle de Eventos na Escola | MiniHacka P3 Informática</title>
+    <meta name="description" content="Um site para controlar e gerenciar eventos na escola, reunindo programação, responsáveis, locais, inscrições e necessidades de organização." />
+    <meta name="theme-color" content="#be123c" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body style="--primary: #be123c; --secondary: #0f766e; --accent: #f59e0b;">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Controle de Eventos na Escola">
+        <span class="brand-mark">05</span>
+        <span>Eventos</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#previa">Prévia</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <h1>Controle de Eventos na Escola</h1>
+          <p class="tagline">Planejamento, inscrições e organização de eventos escolares.</p>
+          <p>Um site para controlar e gerenciar eventos na escola, reunindo programação, responsáveis, locais, inscrições e necessidades de organização.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#previa">Planejar evento</a>
+            <a class="button button-secondary" href="#equipe">Conhecer equipe</a>
+          </div>
+          <ol class="step-list" aria-label="Fluxo principal"><li>Criar evento</li><li>Definir tarefas</li><li>Acompanhar inscrições</li></ol>
+        </div>
+        <div class="hero-media" aria-label="Visual do projeto">
+          <img src="assets/visual.svg" alt="Prévia visual do site Controle de Eventos na Escola" />
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-heading">
+          <span>Projeto da equipe 05</span>
+          <h2>Exemplo genérico ligado à ideia da equipe.</h2>
+        </div>
+        <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Calendário de eventos</h3>
+          <p>Datas, horários e locais ficam organizados em uma agenda visual.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Responsáveis e tarefas</h3>
+          <p>Cada atividade tem equipe responsável, materiais e status.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Inscrições e presença</h3>
+          <p>Participantes podem ser listados para oficinas, palestras ou apresentações.</p>
+        </article></div>
+      </section>
+
+      <section class="section examples-section" id="exemplos">
+        <div class="section-heading">
+          <span>Exemplos de uso</span>
+          <h2>Dados fictícios para demonstrar o funcionamento.</h2>
+        </div>
+        <div class="examples-grid">
+        <article class="example-card">
+          <h3>Feira técnica</h3>
+          <p>Evento com estandes, apresentação de projetos e lista de materiais.</p>
+        </article>
+        <article class="example-card">
+          <h3>Palestra</h3>
+          <p>Agenda registra local, horário, palestrante e turma convidada.</p>
+        </article>
+        <article class="example-card">
+          <h3>Gincana</h3>
+          <p>Tarefas, equipes e pontuação ficam reunidas em um painel.</p>
+        </article></div>
+      </section>
+
+      <section class="section preview-section" id="previa">
+        <div class="preview-copy">
+          <span>Prévia interativa</span>
+          <h2>Troque o cenário e veja uma simulação.</h2>
+          <p data-demo-summary>Evento fictício com 12 equipes, estandes e avaliação.</p>
+          <div class="chip-row" aria-label="Opções da prévia">
+          <button class="chip is-active" type="button" data-scenario-title="Mostra de projetos" data-scenario-summary="Evento fictício com 12 equipes, estandes e avaliação." data-scenario-meta="Status: em montagem" data-scenario-detail="O site lista responsáveis, necessidades e horários de apresentação.">Feira técnica</button>
+          <button class="chip" type="button" data-scenario-title="Auditório - 15h" data-scenario-summary="Palestra sobre tecnologia com inscrição por turma." data-scenario-meta="Vagas: 80" data-scenario-detail="A coordenação acompanha inscritos e presença esperada.">Palestra</button>
+          <button class="chip" type="button" data-scenario-title="Equipes e tarefas" data-scenario-summary="Atividades da gincana aparecem com pontuação e responsáveis." data-scenario-meta="Status: em andamento" data-scenario-detail="O painel ajuda a controlar etapas sem perder tarefas importantes.">Gincana</button></div>
+          <article class="demo-panel" aria-live="polite">
+            <span data-demo-meta>Status: em montagem</span>
+            <strong data-demo-title>Mostra de projetos</strong>
+            <p data-demo-detail>O site lista responsáveis, necessidades e horários de apresentação.</p>
+          </article>
+          <button class="button button-primary" type="button" data-demo-action>Planejar evento</button>
+          <p class="counter" data-counter>Interações nesta visita: 0</p>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>Eventos</span>
+            <strong>5</strong>
+            <p>Programados no mês.</p>
+          </article>
+          <article class="metric-card">
+            <span>Inscritos</span>
+            <strong>146</strong>
+            <p>Participantes previstos.</p>
+          </article>
+          <article class="metric-card">
+            <span>Tarefas</span>
+            <strong>18</strong>
+            <p>Pendências da organização.</p>
+          </article></div>
+      </section>
+
+      <section class="section team-section" id="equipe">
+        <div class="section-heading">
+          <span>Integrantes</span>
+          <h2>Funções da equipe no desenvolvimento.</h2>
+        </div>
+        <div class="team-grid">
+        <article class="member-card">
+          <span>Gerente de Ideias</span>
+          <strong>MIGUEL AGUILAR RIOS FRANÇA</strong>
+        </article>
+        <article class="member-card">
+          <span>Designer</span>
+          <strong>JOÃO DAVY SANTOS DA SILVA</strong>
+        </article>
+        <article class="member-card">
+          <span>Construtor(a) HTML</span>
+          <strong>ARTHUR LOBATO CAMPOS</strong>
+        </article>
+        <article class="member-card">
+          <span>Estilista CSS</span>
+          <strong>JULIO MARCO DOS SANTOS COLARES</strong>
+        </article></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>MiniHacka 2026-1 - 3º período de Informática (Integrado).</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
